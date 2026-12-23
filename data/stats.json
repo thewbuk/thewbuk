@@ -1,8 +1,8 @@
 {
- "total": 2908,
- "longest": 121,
- "active": 361,
- "days": 367,
+ "total": 2914,
+ "longest": 123,
+ "active": 363,
+ "days": 368,
  "levels": [
   1,
   1,
@@ -370,7 +370,8 @@
   1,
   1,
   2,
-  0
+  1,
+  1
  ],
  "firstDow": 0,
  "top": [
