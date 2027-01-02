@@ -2,7 +2,7 @@
  "total": 3270,
  "longest": 131,
  "active": 364,
- "days": 370,
+ "days": 371,
  "levels": [
   1,
   1,
@@ -373,6 +373,7 @@
   1,
   1,
   1,
+  0,
   0
  ],
  "firstDow": 0,
